@@ -10,7 +10,7 @@
 
 ### About me
 
-I'm the **owner of Perains ON Tecnologia** and its **founder & product engineer** (since May 2026), **creator and lead maintainer of [Perains ON Sistemas](https://perainson.duckdns.org)** — a modular, multi-tenant ERP platform for Brazilian accounting, churches, and commerce — and **creator and lead maintainer of the FedoraPI distribution** ([fedorapi](https://github.com/EmanuProds/fedorapi)). I also build my own AI engineering harness and administer **Oracle Cloud** infrastructure.
+I'm the **owner of Perains ON Tecnologia** and its **founder & product engineer** (since May 2026), **creator and lead maintainer of [Perains ON Sistemas](https://perainson.com.br)** — a modular, multi-tenant ERP platform for Brazilian accounting, churches, and commerce — and **creator and lead maintainer of the FedoraPI distribution** ([fedorapi](https://github.com/EmanuProds/fedorapi)). I also build my own AI engineering harness and administer **Oracle Cloud** infrastructure.
 
 - **Product**: Go 1.27 API (chi, sqlc, pgx, golang-migrate) + React 19 / Vite 8 / TypeScript frontend, contract-first OpenAPI with generated clients, PostgreSQL 18 with Row-Level Security.
 - **Distro**: FedoraPI — immutable Fedora/Bluefin-based images, ISOs and one-click presets for development, everyday use and gaming.
@@ -50,7 +50,7 @@ I build my own **AI agent harness** on [OpenCode](https://opencode.ai) — the s
 
 **PerainsON Technology** — *Software Engineer* · *May 2026 — Present*
 
-- Architected and built **[Perains ON Sistemas](https://perainson.duckdns.org)** from zero: four modules (Contábil Connect, Igreja Connect, Gerência Connect, Plataforma) on a single multi-tenant PostgreSQL database isolated by Row-Level Security.
+- Architected and built **[Perains ON Sistemas](https://perainson.com.br)** from zero: four modules (Contábil Connect, Igreja Connect, Gerência Connect, Plataforma) on a single multi-tenant PostgreSQL database isolated by Row-Level Security.
 - Implemented the **payroll workflow**: preview → findings → operator approval → confirm/cancel, with CSV export and audit trails.
 - Built an **API-first backend** (go-chi, sqlc, pgx, golang-migrate, golang-jwt) with an OpenAPI 3.0 contract and a TypeScript client generated via orval; Vitest unit tests and CI gates on every change.
 
@@ -65,7 +65,7 @@ I build my own **AI agent harness** on [OpenCode](https://opencode.ai) — the s
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| **[Perains ON Sistemas](https://perainson.duckdns.org)** | Multi-tenant ERP for accounting, churches and commerce | `Go` `React` `TypeScript` `PostgreSQL` `OpenAPI` `OCI` |
+| **[Perains ON Sistemas](https://perainson.com.br)** | Multi-tenant ERP for accounting, churches and commerce | `Go` `React` `TypeScript` `PostgreSQL` `OpenAPI` `OCI` |
 | **[opencode-hardness](https://github.com/EmanuProds/opencode-hardness)** | Agents, guardrails, memory and validation gates for OpenCode | `TypeScript` `Shell Script` |
 | **[fedorapi](https://github.com/EmanuProds/fedorapi)** | FedoraPI: immutable Fedora/Bluefin images and ISOs with dev presets | `BlueBuild` `Shell Script` `GitHub Actions` |
 | **[gtk-theme-sync](https://github.com/EmanuProds/gtk-theme-sync)** | Keeps the GNOME accent color in sync with Zed, Ghostty and Flatpak GTK3 themes | `Go` `GTK` |
