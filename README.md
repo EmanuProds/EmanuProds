@@ -73,7 +73,7 @@ I build my own **AI agent harness** on [OpenCode](https://opencode.ai) — the s
 | **[client-on](https://github.com/EmanuProds/client-on)** | Customer service platform routing WhatsApp messages by department | `Next.js` `Express` `PostgreSQL` |
 | **[archpi](https://github.com/EmanuProds/archpi)** & **[dotfiles](https://github.com/EmanuProds/dotfiles)** | Automated Arch/Fedora workstation setup (archpi: 4 stars) | `Shell Script` `Automation` |
 
-Also on GitHub: [opencode-desktop-titlebar](https://github.com/EmanuProds/opencode-desktop-titlebar) (Python) and [about-me](https://github.com/EmanuProds/about-me) (portfolio).
+Also on GitHub: [opencode-desktop-titlebar](https://github.com/EmanuProds/opencode-desktop-titlebar) (Python).
 
 ---
 
