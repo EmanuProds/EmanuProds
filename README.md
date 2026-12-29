@@ -10,7 +10,7 @@
 
 ### About me
 
-I'm the **owner of Perains ON Tecnologia** and its **sole software developer** (since May 2026), **creator and lead maintainer of [Perains ON Sistemas](https://perainson.duckdns.org)** — a modular, multi-tenant ERP platform for Brazilian accounting, churches, and commerce — and **creator and lead maintainer of the FedoraPI distribution** ([fedorapi](https://github.com/EmanuProds/fedorapi)). I also build my own AI engineering harness and administer **Oracle Cloud** infrastructure.
+I'm the **owner of Perains ON Tecnologia** and its **Founder & Product Engineer** (since May 2026), **creator and lead maintainer of [Perains ON Sistemas](https://perainson.duckdns.org)** — a modular, multi-tenant ERP platform for Brazilian accounting, churches, and commerce — and **creator and lead maintainer of the FedoraPI distribution** ([fedorapi](https://github.com/EmanuProds/fedorapi)). I also build my own AI engineering harness and administer **Oracle Cloud** infrastructure.
 
 - **Product**: Go 1.27 API (chi, sqlc, pgx, golang-migrate) + React 19 / Vite 8 / TypeScript frontend, contract-first OpenAPI with generated clients, PostgreSQL 18 with Row-Level Security.
 - **Distro**: FedoraPI — immutable Fedora/Bluefin-based images, ISOs and one-click presets for development, everyday use and gaming.
