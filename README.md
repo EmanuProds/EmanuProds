@@ -10,9 +10,10 @@
 
 ### About me
 
-I'm the **sole software developer at Perains ON Technology** (since May 2026), where I design and ship **[Perains ON Sistemas](https://perainson.duckdns.org)** — a modular, multi-tenant ERP platform for Brazilian accounting, churches, and commerce. I also build my own AI engineering harness and administer **Oracle Cloud** infrastructure.
+I'm the **owner of Perains ON Tecnologia** and its **sole software developer** (since May 2026), **creator and lead maintainer of [Perains ON Sistemas](https://perainson.duckdns.org)** — a modular, multi-tenant ERP platform for Brazilian accounting, churches, and commerce — and **creator and lead maintainer of the FedoraPI distribution** ([fedorapi](https://github.com/EmanuProds/fedorapi)). I also build my own AI engineering harness and administer **Oracle Cloud** infrastructure.
 
 - **Product**: Go 1.27 API (chi, sqlc, pgx, golang-migrate) + React 19 / Vite 8 / TypeScript frontend, contract-first OpenAPI with generated clients, PostgreSQL 18 with Row-Level Security.
+- **Distro**: FedoraPI — immutable Fedora/Bluefin-based images, ISOs and one-click presets for development, everyday use and gaming.
 - **Engineering**: CI gates on every change, unit tests, reproducible Linux workstations (Arch/Fedora), and an OpenCode-based agent harness with persistent memory.
 - Pursuing a **B.Sc. in Computer Science** at Descomplica Uniamerica (2025 — 2029) · deepening Cloud Computing and Software Architecture · Linux daily driver.
 
@@ -40,7 +41,7 @@ Badges are ordered from most to least used today.
 I build my own **AI agent harness** on [OpenCode](https://opencode.ai) — the scaffolding around the model matters as much as the model itself:
 
 - **[opencode-hardness](https://github.com/EmanuProds/opencode-hardness)** — 10 least-privilege agents, 4 plugins (scope guard, SQLite memory + checkpoints, graphify navigator, post-edit validation gates), slash commands and reusable rules.
-- **[omnicatalog](https://github.com/EmanuProds/omnicatalog)** — discovers and validates free models from OmniRoute, checks tool calling, context and speed, and maintains model combos; powered by a 75-model evaluation battery.
+- **FreeLLMAPI + OpenCode Go** — local gateway pooling free model tiers behind one key (`freellmapi/auto:go` with named fallback profiles) paired with context-saving plugins (automatic compaction and context budgeting) to keep long agent sessions inside the model's useful window, plus model organization per agent role.
 - **Tooling** — LSPs (Go, TypeScript, SQL, Python, Rust, Java), MCP servers and CI-grade verification on every edit.
 
 ---
@@ -65,22 +66,14 @@ I build my own **AI agent harness** on [OpenCode](https://opencode.ai) — the s
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
 | **[Perains ON Sistemas](https://perainson.duckdns.org)** | Multi-tenant ERP for accounting, churches and commerce | `Go` `React` `TypeScript` `PostgreSQL` `OpenAPI` `OCI` |
-| **[opencode-hardness](https://github.com/EmanuProds/opencode-hardness)** | Agents, guardrails, memory and validation gates for OpenCode | `TypeScript` `Bash` |
-| **[fedorapi](https://github.com/EmanuProds/fedorapi)** | Immutable Fedora/Bluefin images and ISOs with dev presets | `BlueBuild` `Bash` `GitHub Actions` |
-| **[omnicatalog](https://github.com/EmanuProds/omnicatalog)** | Validates free LLM models and generates OpenCode combos | `Go` `OpenCode` `OmniRoute` |
-| **[client-on](https://github.com/EmanuProds/client-on)** | Customer service platform routing WhatsApp messages by department | `Next.js` `Express` `PostgreSQL` |
+| **[opencode-hardness](https://github.com/EmanuProds/opencode-hardness)** | Agents, guardrails, memory and validation gates for OpenCode | `TypeScript` `Shell Script` |
+| **[fedorapi](https://github.com/EmanuProds/fedorapi)** | FedoraPI: immutable Fedora/Bluefin images and ISOs with dev presets | `BlueBuild` `Shell Script` `GitHub Actions` |
+| **[gtk-theme-sync](https://github.com/EmanuProds/gtk-theme-sync)** | Keeps the GNOME accent color in sync with Zed, Ghostty and Flatpak GTK3 themes | `Go` `GTK` |
 | **[image2file](https://github.com/EmanuProds/image2file)** | GTK4 desktop app turning document images into organized PDFs via OCR | `Python` `GTK4` `Tesseract` |
+| **[client-on](https://github.com/EmanuProds/client-on)** | Customer service platform routing WhatsApp messages by department | `Next.js` `Express` `PostgreSQL` |
 | **[archpi](https://github.com/EmanuProds/archpi)** & **[dotfiles](https://github.com/EmanuProds/dotfiles)** | Automated Arch/Fedora workstation setup (archpi: 4 stars) | `Bash` `Automation` |
 
-Also on GitHub: [gtk-theme-sync](https://github.com/EmanuProds/gtk-theme-sync) (Go), [opencode-desktop-titlebar](https://github.com/EmanuProds/opencode-desktop-titlebar) (Python) and [about-me](https://github.com/EmanuProds/about-me) (portfolio).
-
----
-
-### Activity
-
-<p align="center">
- <img src="github-metrics.svg" alt="EmanuProds GitHub metrics generated daily by lowlighter/metrics" width="480" />
-</p>
+Also on GitHub: [opencode-desktop-titlebar](https://github.com/EmanuProds/opencode-desktop-titlebar) (Python) and [about-me](https://github.com/EmanuProds/about-me) (portfolio).
 
 ---
 
