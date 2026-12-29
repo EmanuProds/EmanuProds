@@ -32,7 +32,7 @@ Badges are ordered from most to least used today.
 | **Testing** | ![Go test](https://img.shields.io/badge/Go_test-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F19?style=for-the-badge&logo=vitest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white) |
 | **DevOps & Cloud** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white) |
 
-> **Historical / previously used:** Angular, Microsoft SQL Server, Firebird and Playwright come from earlier project versions and past work. Today's active stack is Go + React + PostgreSQL.
+> **Historical / previously used:** Angular, Microsoft SQL Server and Firebird come from earlier project versions and past work. Today's active stack is Go + React + PostgreSQL.
 
 ---
 
